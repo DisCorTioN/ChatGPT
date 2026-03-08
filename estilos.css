@@ -1,0 +1,108 @@
+:root {
+--verde-ia: #10a37f;
+--verde-oscuro: #0a3d2e;
+--negro-profundo: #0d1117;
+--gris-oscuro: #161b22;
+}
+
+body{
+font-family: Arial, sans-serif;
+margin:0;
+background-color:var(--negro-profundo);
+color:white;
+}
+
+header{
+text-align:center;
+padding:20px;
+}
+
+.header-contenido{
+display:flex;
+justify-content:center;
+align-items:center;
+gap:15px;
+}
+
+.logo{
+width:50px;
+}
+
+#titulo-principal{
+color:var(--verde-ia);
+}
+
+.descripcion{
+color:#9be9d4;
+}
+
+nav ul{
+display:flex;
+justify-content:center;
+list-style:none;
+padding:10px;
+margin:0;
+background-color:var(--verde-oscuro);
+}
+
+nav a{
+color:white;
+text-decoration:none;
+padding:10px 20px;
+}
+
+nav a:hover{
+background-color:black;
+color:var(--verde-ia);
+}
+
+.contenedor-general{
+max-width:900px;
+margin:auto;
+}
+
+.seccion{
+padding:25px;
+background-color:var(--gris-oscuro);
+margin:20px;
+border-left:4px solid var(--verde-ia);
+border-radius:8px;
+}
+
+.subtitulo{
+color:var(--verde-ia);
+}
+
+.imagen{
+width:200px;
+display:block;
+margin:auto;
+margin-top:20px;
+}
+
+.campeon{
+border:1px solid var(--verde-ia);
+padding:15px;
+margin:15px 0;
+background-color:#121a17;
+border-radius:6px;
+}
+
+.destacado{
+border:2px solid #00ffcc;
+}
+
+article > h3{
+color:var(--verde-ia);
+}
+
+h3 + p{
+font-style:italic;
+}
+
+footer{
+background-color:black;
+color:var(--verde-ia);
+text-align:center;
+padding:12px;
+}
